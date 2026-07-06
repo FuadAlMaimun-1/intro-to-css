@@ -1,0 +1,13 @@
+article{
+    background-color: blueviolet;
+}
+.box {
+  display: inline-block;
+  width: 120px;
+  height: 60px;
+  background: orange;
+  margin: 10px;
+  text-align: center;
+  line-height: 60px;
+  
+}
